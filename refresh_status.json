@@ -1,15 +1,10 @@
 {
-  "last_refresh_time": "2026-12-17T18:13:07.463832",
+  "last_refresh_time": "2026-12-18T18:00:54.276302",
   "last_success": true,
   "seasons": {
     "2026": 714483
   },
   "history": [
-    {
-      "timestamp": "2026-10-18T16:14:56.622300",
-      "success": true,
-      "reason": "OK"
-    },
     {
       "timestamp": "2026-10-19T18:54:58.488003",
       "success": true,
@@ -302,6 +297,11 @@
     },
     {
       "timestamp": "2026-12-17T18:09:06.669386",
+      "success": true,
+      "reason": "OK"
+    },
+    {
+      "timestamp": "2026-12-18T17:56:43.884612",
       "success": true,
       "reason": "OK"
     }
